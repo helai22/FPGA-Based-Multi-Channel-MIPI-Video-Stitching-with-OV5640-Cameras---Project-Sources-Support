@@ -327,7 +327,7 @@ FPGA开发板型号为Xilinx–Zynq7030–xc7z030ffg676-2；
 ## 我已有的所有FPGA工程源码总目录----方便你快速找到自己喜欢的项目
 其实一直有朋友反馈，说我的博客文章太多了，看得一头雾水，不方便快速定位找到自己想要的项目，所以本博文置顶，列出我目前已有的所有项目，并给出总目录，每个项目的文章链接，当然，本博文实时更新。以下是博客地址：
 
-[](https://blog.csdn.net/qq_41667729/article/details/136248861)
+[点击直接前往](https://blog.csdn.net/qq_41667729/article/details/136248861)
 
 ## 我这里已有的 MIPI 编解码方案
 我这里目前已有丰富的基于FPGA的MIPI编解码方案，主要是MIPI解码的，既有纯vhdl实现的MIPI解码，也有调用Xilinx官方IP实现的MIPI解码，既有2line的MIPI解码，也有4line的MIPI解码，既有4K分辨率的MIPI解码，也有小到720P分辨率的MIPI解码；
@@ -338,7 +338,7 @@ FPGA开发板型号为Xilinx–Zynq7030–xc7z030ffg676-2；
 
 专栏地址如下：
 
-[](https://blog.csdn.net/qq_41667729/category_12243354.html?spm=1001.2014.3001.5482)
+[点击直接前往](https://blog.csdn.net/qq_41667729/category_12243354.html?spm=1001.2014.3001.5482)
 
 ## 我这里已有的FPGA图像缩放方案
 我的主页目前有FPGA图像缩放专栏，改专栏收录了我目前手里已有的FPGA图像缩放方案；
@@ -349,14 +349,14 @@ FPGA开发板型号为Xilinx–Zynq7030–xc7z030ffg676-2；
 
 以下是专栏地址：
 
-[](https://blog.csdn.net/qq_41667729/category_12436811.html?spm=1001.2014.3001.5482)
+[点击直接前往](https://blog.csdn.net/qq_41667729/category_12436811.html?spm=1001.2014.3001.5482)
 
 ## FPGA视频拼接叠加融合方案推荐
 我的主页目前有FPGA视频拼接叠加融合专栏，改专栏收录了我目前手里已有的FPGA视频拼接叠加融合方案，从实现方式分类有基于HSL实现的视频拼接、基于纯verilog代码实现的视频拼接；从应用上分为单路、2路、3路、4路、8路、16路视频拼接；视频缩放+拼接；视频融合叠加；
 
 从输入视频分类可分为OV5640摄像头视频拼接、SDI视频拼接、CameraLink视频拼接等等；以下是专栏地址：
 
-[](https://blog.csdn.net/qq_41667729/category_12439062.html?spm=1001.2014.3001.5482)
+[点击直接前往](https://blog.csdn.net/qq_41667729/category_12439062.html?spm=1001.2014.3001.5482)
 
 # 3、详细设计方案
 
@@ -1173,7 +1173,7 @@ Accordingly, this project and its source code are provided for the personal stud
 ## Master Index of All My FPGA Project Sources ---- Find the Project You Want Quickly
 Readers have often told me that my blog has so many posts that it is hard to locate a specific project quickly. This post is therefore pinned as a master index listing all projects I currently offer, with a link to each article; it is updated continuously. Blog address:
 
-[](https://blog.csdn.net/qq_41667729/article/details/136248861)
+[Go to the post](https://blog.csdn.net/qq_41667729/article/details/136248861)
 
 ## MIPI Encode/Decode Solutions Available Here
 I offer a broad set of FPGA-based MIPI encode/decode solutions, mainly MIPI decoding: pure-VHDL MIPI decoding as well as decoding using official Xilinx IPs; 2-lane and 4-lane MIPI decoding; resolutions from 4K down to 720P;
@@ -1184,7 +1184,7 @@ I have therefore created a dedicated column for MIPI encoding/decoding and colle
 
 Column address:
 
-[](https://blog.csdn.net/qq_41667729/category_12243354.html?spm=1001.2014.3001.5482)
+[Go to the column](https://blog.csdn.net/qq_41667729/category_12243354.html?spm=1001.2014.3001.5482)
 
 ## FPGA Image Scaling Solutions Available Here
 My homepage has a dedicated FPGA image scaling column that collects all FPGA image scaling solutions I currently offer;
@@ -1195,14 +1195,14 @@ By input video source, they include OV5640 camera video scaling, SDI video scali
 
 Column address:
 
-[](https://blog.csdn.net/qq_41667729/category_12436811.html?spm=1001.2014.3001.5482)
+[Go to the column](https://blog.csdn.net/qq_41667729/category_12436811.html?spm=1001.2014.3001.5482)
 
 ## Recommended FPGA Video Stitching, Overlay and Blending Solutions
 My homepage has a dedicated column on FPGA video stitching, overlay and blending, which collects all such solutions I currently offer. By implementation approach, these include HLS-based video stitching and pure-Verilog video stitching; by application, single-channel, 2-channel, 3-channel, 4-channel, 8-channel and 16-channel video stitching, video scaling plus stitching, and video blending/overlay;
 
 By input video source, they include OV5640 camera video stitching, SDI video stitching and CameraLink video stitching, among others. Column address:
 
-[](https://blog.csdn.net/qq_41667729/category_12439062.html?spm=1001.2014.3001.5482)
+[Go to the column](https://blog.csdn.net/qq_41667729/category_12439062.html?spm=1001.2014.3001.5482)
 
 # 3. Detailed Design
 
@@ -1214,7 +1214,6 @@ The design block diagram of the projects using the MIPI CSI-2 RX Subsystem IP co
 The design block diagram of the projects using pure VHDL code for MIPI video decoding is shown below:
 
 ![Design block diagram: pure-VHDL decoding solution](./figures/fig04_block_vhdl_EN.png)
-
 
 ## OV5640 and Its Configuration
 The input video uses a low-cost OV5640 camera module configured for MIPI mode, 2 lanes, RAW10 data format, 1000 Mbps lane rate, 1280x720 video resolution and one pixel per clock. The OV5640 requires configuration over the SCCB bus, which is equivalent to I2C; the pure-FPGA projects use AXI GPIO to emulate I2C;
